@@ -1,5 +1,5 @@
 {
-  "heartbeat_week": "2026-W51",
+  "heartbeat_week": "2026-W52",
   "items": {
     "https://ee.co.uk/products/nintendo-switch-2-zelda-ocarina-of-time-special-edition": {
       "fails": 0,
@@ -23,11 +23,11 @@
       "warned": false
     },
     "https://www.amazon.co.uk/dp/B0HJ8344SW": {
-      "fails": 2,
+      "fails": 3,
       "last_good": "out",
       "price": null,
       "status": "unknown",
-      "warned": false
+      "warned": true
     }
   }
 }
