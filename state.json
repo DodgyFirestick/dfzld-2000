@@ -23,11 +23,11 @@
       "warned": false
     },
     "https://www.amazon.co.uk/dp/B0HJ8344SW": {
-      "fails": 3,
-      "last_good": "out",
+      "fails": 0,
+      "last_good": "in",
       "price": null,
-      "status": "unknown",
-      "warned": true
+      "status": "in",
+      "warned": false
     }
   }
 }
