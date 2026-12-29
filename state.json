@@ -24,9 +24,9 @@
     },
     "https://www.amazon.co.uk/dp/B0HJ8344SW": {
       "fails": 0,
-      "last_good": "in",
+      "last_good": "out",
       "price": null,
-      "status": "in",
+      "status": "out",
       "warned": false
     }
   }
